@@ -13,15 +13,25 @@ Ask things like:
 
 > Install the hotel-deals and flight-deals skills from https://github.com/kmadhok/travel-deals
 
-**By hand:**
+**By hand:** download the skills once:
 
 ```sh
 git clone https://github.com/kmadhok/travel-deals ~/travel-deals
-mkdir -p ~/.claude/skills && ln -s ~/travel-deals/skills/* ~/.claude/skills/   # Claude Code
-mkdir -p ~/.codex/skills && ln -s ~/travel-deals/skills/* ~/.codex/skills/     # Codex
 ```
 
-Start a new session afterwards. To update later: `git -C ~/travel-deals pull`.
+Then for Claude Code:
+
+```sh
+mkdir -p ~/.claude/skills && ln -s ~/travel-deals/skills/* ~/.claude/skills/
+```
+
+Or for Codex:
+
+```sh
+mkdir -p ~/.codex/skills && ln -s ~/travel-deals/skills/* ~/.codex/skills/
+```
+
+Start a new session afterwards. To update later, run `git -C ~/travel-deals pull`.
 
 **Claude app or claude.ai:** download [hotel-deals.zip](https://github.com/kmadhok/travel-deals/releases/latest/download/hotel-deals.zip) and [flight-deals.zip](https://github.com/kmadhok/travel-deals/releases/latest/download/flight-deals.zip), then add each under Settings → Capabilities → Skills. In the app the helper scripts may not reach the internet, so the assistant falls back to searching the sites itself.
 
