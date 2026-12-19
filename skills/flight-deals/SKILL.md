@@ -14,7 +14,7 @@ Accept a destination and dates alone. If no origin is given, use the user's home
 ## Workflow
 
 1. Resolve real airports. For a metro, check all relevant commercial airports in the city search and shortlist specific airport pairs. Never pass metro codes as airports to the helper. Check the shortlisted airports separately, for example both ORD and MDW for Chicago. Preserve requested dates. Check local times, overnight arrivals and usable time at destination. If a hotel stay was mentioned, flag flights arriving after the relevant night. Honor a specific airport restriction. Show any alternate-date or nearby-airport options separately.
-2. Create a new private run directory. `S` is the folder that contains this file; the script needs only Python 3 and curl. Run the helper with real airport codes and ISO dates. Omit the return argument for one way. Use `--adults N` for up to nine adults. For children, different cabins or multi-city requests, use the websites' own controls and exclude incompatible script prices.
+2. Create a new private run directory. `S` is the folder that contains this file; the script needs only Python 3.9+ and curl. Run the helper with real airport codes and ISO dates. Omit the return argument for one way. Use `--adults N` for up to nine adults. For children, different cabins or multi-city requests, use the websites' own controls and exclude incompatible script prices.
    ```sh
    umask 077
    python3 -B "$S/scripts/flights.py" "$origin" "$destination" "$outbound" "$return_date" > fares.json

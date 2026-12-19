@@ -27,4 +27,4 @@ Start a new session afterwards. To update later: `git -C ~/travel-deals pull`.
 
 ## Needs
 
-Python 3 and curl (already on Macs and most Linux machines). No accounts or API keys.
+Python 3.9 or newer and curl (already on Macs and most Linux machines). No accounts or API keys.

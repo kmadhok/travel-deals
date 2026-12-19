@@ -13,7 +13,7 @@ Use the location and stay dates as the complete brief. Default to one room, two 
 
 ## Run the search
 
-`S` is the folder that contains this file. The script needs only Python 3 and curl.
+`S` is the folder that contains this file. The script needs only Python 3.9+ and curl.
 
 1. Create a private directory for this run and run the following, substituting the resolved place and ISO dates. Keep the JSON for the links. Start the searches near each other and note timestamps.
    ```sh
