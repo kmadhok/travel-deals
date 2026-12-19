@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hotel Deals"
+  short_description: "Compare hotel rates and verify checkout without booking"
+  default_prompt: "Use $hotel-deals to compare hotel prices for my destination and dates and verify the best checkout terms without booking."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flight Deals"
+  short_description: "Compare flights, fares and baggage costs"
+  default_prompt: "Use $flight-deals to compare flights for my route and dates and verify fares without booking."
